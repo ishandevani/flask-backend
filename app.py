@@ -30,7 +30,7 @@ def load():
 
 @app.route("/api/version", methods=["GET"])
 def get_version():
-    return jsonify({"new vesrion comming soon": "1.0.0"}), 200
+    return jsonify({"new vesrion comming soon": "1.1.0"}), 200
 
 @app.route("/api/user", methods=["GET", "POST"])
 def handle_users():
