@@ -28,6 +28,10 @@ def write_users(users):
 def load():
     return jsonify({"message": "Flask backend is running"})
 
+@app.route("/api/version", methods=["GET"])
+def get_version():
+    return jsonify({"new vesrion comming soon": "1.0.0"}), 200
+
 @app.route("/api/user", methods=["GET", "POST"])
 def handle_users():
     if request.method == "POST":
